@@ -1,15 +1,15 @@
 {
     "bomFormat": "CycloneDX",
     "specVersion": "1.5",
-    "serialNumber": "urn:uuid:82caf674-98f3-413c-a6be-8b101444920f",
+    "serialNumber": "urn:uuid:13ac74df-0f0c-49f6-bc0f-dce5034dff9f",
     "version": 1,
     "metadata": {
-        "timestamp": "2026-03-03T11:21:19Z",
+        "timestamp": "2026-08-25T13:25:53Z",
         "tools": [
             {
                 "vendor": "Black Duck",
                 "name": "Hub",
-                "version": "2025.10.0"
+                "version": "2026.7.0"
             },
             {
                 "vendor": "CycloneDX",
@@ -24,12 +24,9 @@
         ],
         "component": {
             "type": "application",
-            "bom-ref": "a7a935d9-fc79-4d5a-93aa-12174e43ebc2",
-            "supplier": {
-                "name": ""
-            },
+            "bom-ref": "aebe54bd-5d53-403c-8447-e88e10ca7589",
             "name": "button_Part_Drivers",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "licenses": [
                 {
                     "license": {
@@ -47,21 +44,21 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "a7a935d9-fc79-4d5a-93aa-12174e43ebc2"
+                    "value": "aebe54bd-5d53-403c-8447-e88e10ca7589"
                 }
             ]
+        },
+        "supplier": {
+            "name": "STMicroelectronics NV"
         }
     },
     "components": [
         {
             "type": "library",
-            "bom-ref": "678c735a-e80e-4e33-9ddb-07b2431bed48",
-            "supplier": {
-                "name": ""
-            },
+            "bom-ref": "aebe54bd-5d53-403c-8447-e88e10ca7589---7f5a65a7-6351-4e4f-84ab-fff85fb22ff7",
             "author": "STMicroelectronics",
             "name": "button_Part_Drivers",
-            "version": "0.5.0",
+            "version": "2.0.1",
             "licenses": [
                 {
                     "license": {
@@ -79,16 +76,16 @@
                 },
                 {
                     "name": "BlackDuck-ComponentVersion",
-                    "value": "678c735a-e80e-4e33-9ddb-07b2431bed48"
+                    "value": "7f5a65a7-6351-4e4f-84ab-fff85fb22ff7"
                 }
             ]
         }
     ],
     "dependencies": [
         {
-            "ref": "a7a935d9-fc79-4d5a-93aa-12174e43ebc2",
+            "ref": "aebe54bd-5d53-403c-8447-e88e10ca7589",
             "dependsOn": [
-                "678c735a-e80e-4e33-9ddb-07b2431bed48"
+                "aebe54bd-5d53-403c-8447-e88e10ca7589---7f5a65a7-6351-4e4f-84ab-fff85fb22ff7"
             ]
         }
     ]

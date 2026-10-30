@@ -1,6 +1,6 @@
 # __button Part Drivers__
 
-![tag](https://img.shields.io/badge/tag-2.0.0-brightgreen.svg)
+![tag](https://img.shields.io/badge/tag-2.0.1-brightgreen.svg)
 [![release note](https://img.shields.io/badge/release_note-view_html-gold.svg)](https://htmlpreview.github.io/?https://github.com/STMicroelectronics/stm32-button-part-drivers/blob/main/Release_Notes.html)
 
 ## Overview
@@ -34,4 +34,3 @@ In addition, after calling `button_init()`, the application should call `button_
 This is especially relevant when debounce is enabled at the driver level (`BUTTON_DEBOUNCE != 0`), as the part driver is event-based in that configuration.
 
 Once this is successfully done, all the other part APIs can be used freely.
-

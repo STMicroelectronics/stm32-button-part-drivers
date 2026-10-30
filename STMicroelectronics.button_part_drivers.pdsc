@@ -12,6 +12,14 @@
       <stm32:pack type="PARTDRV" friendlyName="button" shortDesc="button part driver">
         <relocation-info parent="part_drivers" layer="" element=""/>
         <compatibility>
+          <release version="2.0.1">
+            <applicable-schema schemaType="sw-configuration" schemaVersion="3.8.0"/>
+            <applicable-api-group apiType="codegen-getters">
+              <applicable-api apiType="ExtiAPI" apiVersion="1.0.0"/>
+              <applicable-api apiType="pinoutAPI" apiVersion="1.0.0"/>
+              <applicable-api apiType="SWConfigurationAPI" apiVersion="1.0.0"/>
+            </applicable-api-group>
+          </release>
           <release version="2.0.0">
             <applicable-schema schemaType="sw-configuration" schemaVersion="3.7.0"/>
             <applicable-api-group apiType="codegen-getters">
@@ -32,6 +40,9 @@
     <changelog id="Release Notes" name="Release_Notes.html"/>
   </changelogs>
   <releases>
+    <release version="2.0.1" date="2026-08-25">
+      Refer to Release_Notes.md for release details.
+    </release>
     <release version="2.0.0" date="2026-02-17">
       Refer to Release_Notes.md for release details.
     </release>
@@ -87,7 +98,7 @@
         <file category="source" name="gpio/button.c"/>
       </files>
     </component>
-    <component generator="button_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="Button" Cversion="1.0.0" condition="Button CFG Condition" maxInstances="10">
+    <component generator="button_mx2codegen" Cclass="Board Part" Cgroup="STM32CubeMX2 Config" Csub="Button" Cversion="1.1.0" condition="Button CFG Condition" maxInstances="10">
       <description>Button STM32CubeMX2 Config</description>
       <environments>
         <environment name="STM32Cube">
