@@ -76,8 +76,8 @@
                   "actions": [
                     {
                       "type": "error",
-                      "condition": "!$resourcesAllocation.gpioCfg.gpioCfg?.selection",
-                      "message": "Please select a GPIO pin configured as input in HAL GPIO configuration panel."
+                      "condition": "!$resourcesAllocation.gpioCfg.gpioCfg?.selection || ($resourcesAllocation.gpioCfg.debounceIsEnabled && $get('sw-config.gpio-pin-parameter-value', $resourcesAllocation.gpioCfg.gpioCfg.selection, 'basic/enable_exti') != true)",
+                      "message": "Please select a GPIO pin configured as input with EXTI enabled in HAL GPIO configuration panel."
                     }
                   ]
                 },

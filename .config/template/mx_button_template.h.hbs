@@ -80,7 +80,7 @@ extern "C" {
 {{#if (eq @root.extiLine undefined)}}
 /* The EXTI is not enabled on that pin. BUTTON_{{@index}} must be used in polling mode only. Software debounce is also unavailable. */
 #define BUTTON_{{@index}}_EXTI_GETHANDLE()     NULL
-{{~else}}
+{{else}}
 #define BUTTON_{{@index}}_EXTI_GETHANDLE()     mx_gpio_default_{{lowercase @root.extiLine}}_gethandle()
 {{/if}}
 {{#if (eq resourcesAllocation.gpioCfg.debounceIsEnabled true)~}}
